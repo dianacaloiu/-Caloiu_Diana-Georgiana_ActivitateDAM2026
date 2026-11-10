@@ -13,7 +13,6 @@ import androidx.appcompat.app.AppCompatActivity;
 import java.util.ArrayList;
 
 public class PrincipalActivity extends AppCompatActivity {
-
     private TextView tvRezultat;
     private final ArrayList<Medicament> lista = new ArrayList<>();
 
@@ -33,13 +32,12 @@ public class PrincipalActivity extends AppCompatActivity {
                 }
             });
 
-    // Rezultatul de la ActivitateLista (lista după modificări și ștergeri)
+
     private final ActivityResultLauncher<Intent> launcherLista = registerForActivityResult(
             new ActivityResultContracts.StartActivityForResult(),
             result -> {
                 if (result.getResultCode() == RESULT_OK && result.getData() != null) {
-                    ArrayList<Medicament> actualizata =
-                            result.getData().getParcelableArrayListExtra(ActivitateLista.Lista);
+                    ArrayList<Medicament> actualizata = result.getData().getParcelableArrayListExtra(ActivitateLista.Lista);
                     if (actualizata != null) {
                         lista.clear();
                         lista.addAll(actualizata);
@@ -57,17 +55,19 @@ public class PrincipalActivity extends AppCompatActivity {
         Button btnAdauga = findViewById(R.id.btnAdauga);
         Button btnAdaugaAI = findViewById(R.id.btnAdaugaAI);
         Button btnLista = findViewById(R.id.btnLista);
+        Button btnImagini = findViewById(R.id.btnImagini);
 
-        btnAdauga.setOnClickListener(v ->
-                launcher.launch(new Intent(this, ActivitateMedicament.class)));
-        btnAdaugaAI.setOnClickListener(v ->
-                launcher.launch(new Intent(this, ActivitateMedicamentAi.class)));
+        btnAdauga.setOnClickListener(v -> launcher.launch(new Intent(this, ActivitateMedicament.class)));
+        btnAdaugaAI.setOnClickListener(v -> launcher.launch(new Intent(this, ActivitateMedicamentAi.class)));
 
         btnLista.setOnClickListener(v -> {
             Intent intent = new Intent(this, ActivitateLista.class);
             intent.putParcelableArrayListExtra(ActivitateLista.Lista, lista);
             launcherLista.launch(intent);
         });
+
+        //
+        btnImagini.setOnClickListener(v -> startActivity(new Intent(this, ActivitateImagini.class)));
     }
 
     private void actualizeazaText() {
