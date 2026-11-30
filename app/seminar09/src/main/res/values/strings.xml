@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">seminar09</string>
+
+    <string name="buton_vreme">Vremea în oraș</string>
+    <string name="hint_oras">Numele orașului</string>
+    <string name="buton_cauta">Caută vremea</string>
+    <string name="se_incarca">Se încarcă...</string>
+    <string name="completeaza_oras">Completează numele orașului</string>
+    <string name="oras_negasit">Orașul nu a fost găsit</string>
+    <string name="eroare_retea">Eroare la apelul către server</string>
+    <string name="cod_oras">Cod oraș: %1$s</string>
+    <string name="rand_vreme">%1$s: min %2$.1f°C, max %3$.1f°C</string>
+    <string name="text_meniu">Alege o opțiune din meniu</string>
+
+    <string-array name="zile_optiuni">
+        <item>1 zi</item>
+        <item>5 zile</item>
+    </string-array>
+</resources>
