@@ -4,9 +4,17 @@ import android.os.Parcel;
 import android.os.Parcelable;
 
 import androidx.annotation.NonNull;
+import androidx.room.Entity;
+import androidx.room.Ignore;
+import androidx.room.PrimaryKey;
 
+@Entity(tableName = "medicamente")
 public class Medicament implements Parcelable {
-    private boolean cuReteta; //checkbox cu reteta sau fara
+
+    @PrimaryKey(autoGenerate = true)
+    private int id;
+
+    private boolean cuReteta;
     private double pret;
     private String denumire;
     private String tipUtilizare;
@@ -20,6 +28,7 @@ public class Medicament implements Parcelable {
         this.disponibil = false;
     }
 
+    @Ignore
     public Medicament(boolean cuReteta, String denumire, double pret, String tipUtilizare, boolean disponibil) {
         this.denumire = denumire;
         this.pret = pret;
@@ -28,45 +37,23 @@ public class Medicament implements Parcelable {
         this.disponibil = disponibil;
     }
 
-    public boolean isCuReteta() {
-        return cuReteta;
-    }
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
 
-    public void setCuReteta(boolean cuReteta) {
-        this.cuReteta = cuReteta;
-    }
+    public boolean isCuReteta() { return cuReteta; }
+    public void setCuReteta(boolean cuReteta) { this.cuReteta = cuReteta; }
 
-    public double getPret() {
-        return pret;
-    }
+    public double getPret() { return pret; }
+    public void setPret(double pret) { this.pret = pret; }
 
-    public void setPret(double pret) {
-        this.pret = pret;
-    }
+    public String getDenumire() { return denumire; }
+    public void setDenumire(String denumire) { this.denumire = denumire; }
 
-    public String getDenumire() {
-        return denumire;
-    }
+    public String getTipUtilizare() { return tipUtilizare; }
+    public void setTipUtilizare(String tipUtilizare) { this.tipUtilizare = tipUtilizare; }
 
-    public void setDenumire(String denumire) {
-        this.denumire = denumire;
-    }
-
-    public String getTipUtilizare() {
-        return tipUtilizare;
-    }
-
-    public void setTipUtilizare(String tipUtilizare) {
-        this.tipUtilizare = tipUtilizare;
-    }
-
-    public boolean isDisponibil() {
-        return disponibil;
-    }
-
-    public void setDisponibil(boolean disponibil) {
-        this.disponibil = disponibil;
-    }
+    public boolean isDisponibil() { return disponibil; }
+    public void setDisponibil(boolean disponibil) { this.disponibil = disponibil; }
 
     @Override
     public String toString() {
@@ -83,6 +70,7 @@ public class Medicament implements Parcelable {
 
     @Override
     public void writeToParcel(@NonNull Parcel dest, int flags) {
+        dest.writeInt(id);
         dest.writeByte((byte) (cuReteta ? 1 : 0));
         dest.writeDouble(pret);
         dest.writeString(denumire);
@@ -90,7 +78,9 @@ public class Medicament implements Parcelable {
         dest.writeByte((byte) (disponibil ? 1 : 0));
     }
 
+    @Ignore
     protected Medicament(Parcel in) {
+        id = in.readInt();
         cuReteta = in.readByte() != 0;
         pret = in.readDouble();
         denumire = in.readString();

@@ -2,6 +2,8 @@ package com.example.seminar04;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
 import android.widget.Button;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
@@ -13,16 +15,23 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+
 public class ActivitateMedicament extends AppCompatActivity {
 
     public static final String KEY_MEDICAMENT = "medicament";
     public static final String KEY_RATING = "rating";
     public static final String KEY_POZITIE = "pozitie";
 
+    private final ExecutorService executor = Executors.newSingleThreadExecutor();
+    private final Handler handler = new Handler(Looper.getMainLooper());
+
     protected int layoutId() {
         return R.layout.activity_activitate_medicament;
     }
 
+    @SuppressWarnings("deprecation")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -78,18 +87,38 @@ public class ActivitateMedicament extends AppCompatActivity {
 
             Medicament m = new Medicament(cbReteta.isChecked(), denumire,
                     Double.parseDouble(pretText), utilizare, swDisponibil.isChecked());
+            float rating = ratingBar.getRating();
 
-            Bundle bundle = new Bundle();
-            bundle.putParcelable(KEY_MEDICAMENT, m);
-            bundle.putFloat(KEY_RATING, ratingBar.getRating());
             if (modificare) {
-                bundle.putInt(KEY_POZITIE, pozitie);
-            }
+                returneaza(m, rating, pozitie);
+            } else {
 
-            Intent rezultat = new Intent();
-            rezultat.putExtras(bundle);
-            setResult(RESULT_OK, rezultat);
-            finish();
+                executor.execute(() -> {
+                    long id = MedicamenteDatabase.getInstance(this).medicamentDao().insert(m);
+                    m.setId((int) id);
+                    handler.post(() -> returneaza(m, rating, -1));
+                });
+            }
         });
+    }
+
+    private void returneaza(Medicament m, float rating, int pozitie) {
+        Bundle bundle = new Bundle();
+        bundle.putParcelable(KEY_MEDICAMENT, m);
+        bundle.putFloat(KEY_RATING, rating);
+        if (pozitie >= 0) {
+            bundle.putInt(KEY_POZITIE, pozitie);
+        }
+
+        Intent rezultat = new Intent();
+        rezultat.putExtras(bundle);
+        setResult(RESULT_OK, rezultat);
+        finish();
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        executor.shutdown();
     }
 }
