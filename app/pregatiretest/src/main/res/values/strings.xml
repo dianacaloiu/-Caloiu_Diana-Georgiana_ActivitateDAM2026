@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">pregatireTest</string>
+
+    <string name="titlu_principal">Test</string>
+    <string name="titlu_despre">Despre</string>
+    <string name="titlu_statistica">Statistică</string>
+    <string name="menu_incarca_fisier">Încarcă fișier</string>
+    <string name="menu_salveaza">Salvează date</string>
+    <string name="menu_incarca_date">Încarcă date</string>
+    <string name="menu_statistica">Statistică</string>
+    <string name="menu_despre">Despre</string>
+    <string name="toast_incarcate">Elemente încărcate:</string>
+    <string name="toast_salvate">Elemente salvate:</string>
+    <string name="toast_lista_goala">Încarcă mai întâi fișierul</string>
+    <string name="text_statistica">Clienți cu extraopțiuni:</string>
+    <string name="text_despre">Aplicație</string>
+
+</resources>

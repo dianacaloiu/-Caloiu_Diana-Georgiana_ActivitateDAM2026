@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/caloiu_diana_menu_incarca_fisier"
+        android:title="@string/menu_incarca_fisier" />
+    <item android:id="@+id/caloiu_diana_menu_salveaza"
+        android:title="@string/menu_salveaza" />
+    <item android:id="@+id/caloiu_diana_menu_incarca_date"
+        android:title="@string/menu_incarca_date" />
+    <item android:id="@+id/caloiu_diana_menu_statistica"
+        android:title="@string/menu_statistica" />
+    <item android:id="@+id/caloiu_diana_menu_despre"
+        android:title="@string/menu_despre" />
+</menu>
