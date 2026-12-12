@@ -1,0 +1,40 @@
+{
+	"clienti":
+	[
+		{
+			"Nume":"Marian Popescu",
+			"DataContract":"12/12/2020",
+			"TipAbonament":"PREMIUM",
+			"Pret":"119.5",
+			"Extraoptiuni":"DA"
+		},
+		{
+			"Nume":"Dorel Ionescu",
+			"DataContract":"11/10/2021",
+			"TipAbonament":"GOLD",
+			"Pret":"89.5",
+			"Extraoptiuni":"NU"
+		},
+		{
+			"Nume":"Vasile Ion",
+			"DataContract":"10/10/2022",
+			"TipAbonament":"SILVER",
+			"Pret":"78.9",
+			"Extraoptiuni":"NU"
+		},
+		{
+			"Nume":"Ana Maria",
+			"DataContract":"07/05/2023",
+			"TipAbonament":"GOLD",
+			"Pret":"178.9",
+			"Extraoptiuni":"DA"
+		},
+		{
+			"Nume":"Maria Popovici",
+			"DataContract":"03/04/2023",
+			"TipAbonament":"PREMIUM",
+			"Pret":"198.5",
+			"Extraoptiuni":"DA"
+		}
+	]
+}
