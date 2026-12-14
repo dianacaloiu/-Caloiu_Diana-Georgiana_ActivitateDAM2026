@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">pregatireTest3</string>
+
+    <string name="titlu_principal">Proba practică</string>
+    <string name="titlu_lista">Lista</string>
+    <string name="titlu_editare">Editare</string>
+    <string name="buton_incarca">Încarcă fișier</string>
+    <string name="buton_salveaza_date">Salvează date</string>
+    <string name="buton_lista">Lista</string>
+    <string name="buton_nefinalizate">Nefinalizate</string>
+    <string name="buton_salveaza">Salvează</string>
+    <string name="hint_title">Titlu</string>
+    <string name="hint_userid">Id utilizator</string>
+    <string name="completat">Finalizată</string>
+    <string name="nefinalizata">Nefinalizată</string>
+    <string name="eticheta_prioritate">Prioritate</string>
+    <string name="toast_incarcate">Elemente încărcate:</string>
+    <string name="toast_salvate">Elemente salvate:</string>
+    <string name="toast_lista_goala">Încarcă mai întâi fișierul</string>
+    <string name="toast_sters">Sarcină ștearsă</string>
+    <string name="toast_modificat">Sarcină modificată</string>
+    <string name="toast_userid_invalid">Id-ul utilizatorului trebuie să fie un număr</string>
+    <string name="toast_nefinalizate">Sarcini nefinalizate:</string>
+</resources>
