@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">pregatireTest2</string>
+
+    <string name="titlu_principal">Proba practică</string>
+    <string name="titlu_lista">Lista</string>
+    <string name="titlu_editare">Editare</string>
+    <string name="buton_incarca">Încarcă fișier</string>
+    <string name="buton_salveaza_date">Salvează date</string>
+    <string name="buton_lista">Lista</string>
+    <string name="buton_statistica">Statistică</string>
+    <string name="buton_salveaza">Salvează</string>
+    <string name="hint_titlu">Titlu</string>
+    <string name="hint_regizor">Regizor</string>
+    <string name="hint_an">An</string>
+    <string name="hint_gen">Gen</string>
+    <string name="vazut">Văzut</string>
+    <string name="nevazut">Nevăzut</string>
+    <string name="toast_incarcate">Elemente încărcate:</string>
+    <string name="toast_salvate">Elemente salvate:</string>
+    <string name="toast_lista_goala">Încarcă mai întâi fișierul</string>
+    <string name="toast_sters">Film șters</string>
+    <string name="toast_modificat">Film modificat</string>
+    <string name="toast_an_invalid">Anul trebuie să fie un număr</string>
+    <string name="toast_statistica">Filme după anul 2000:</string>
+</resources>

@@ -1,0 +1,12 @@
+{
+  "filme": [
+    {"id": 1, "titlu": "Inception", "regizor": "Christopher Nolan", "an": 2010, "gen": "SF"},
+    {"id": 2, "titlu": "The Godfather", "regizor": "Francis Ford Coppola", "an": 1972, "gen": "Drama"},
+    {"id": 3, "titlu": "Pulp Fiction", "regizor": "Quentin Tarantino", "an": 1994, "gen": "Crima"},
+    {"id": 4, "titlu": "Titanic", "regizor": "James Cameron", "an": 1997, "gen": "Romantic"},
+    {"id": 5, "titlu": "Parasite", "regizor": "Bong Joon-ho", "an": 2019, "gen": "Thriller"},
+    {"id": 6, "titlu": "Interstellar", "regizor": "Christopher Nolan", "an": 2014, "gen": "SF"},
+    {"id": 7, "titlu": "Gladiator", "regizor": "Ridley Scott", "an": 2000, "gen": "Actiune"},
+    {"id": 8, "titlu": "Forrest Gump", "regizor": "Robert Zemeckis", "an": 1994, "gen": "Drama"}
+  ]
+}

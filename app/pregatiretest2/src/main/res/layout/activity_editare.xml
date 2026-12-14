@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/caloiu_diana_et_titlu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_titlu"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/caloiu_diana_et_regizor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_regizor"
+            android:inputType="text" />
+
+        <EditText
+            android:id="@+id/caloiu_diana_et_an"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_an"
+            android:inputType="number" />
+
+        <EditText
+            android:id="@+id/caloiu_diana_et_gen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_gen"
+            android:inputType="text" />
+
+        <Switch
+            android:id="@+id/caloiu_diana_sw_vazut"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/vazut" />
+
+        <Button
+            android:id="@+id/caloiu_diana_btn_salveaza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/buton_salveaza" />
+    </LinearLayout>
+</ScrollView>
